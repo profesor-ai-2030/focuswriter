@@ -1,5 +1,8 @@
-# Tareas de esta actualización
+# Corrección GitHub/Vercel
 
-- [x] Retirar el bloque “Sesión de enfoque” del área inferior.
-- [x] Retirar el estado del temporizador y sus controles asociados.
-- [x] Verificar la interfaz limpia y guardar un nuevo checkpoint.
+- [ ] Crear una copia estable antes de modificar el proyecto.
+- [ ] Eliminar la referencia de analíticas sin variables configuradas.
+- [ ] Incorporar logo y textura en recursos públicos del repositorio.
+- [ ] Cambiar las rutas Manus por rutas compatibles con Vercel.
+- [ ] Ejecutar build y comprobaciones de TypeScript.
+- [ ] Sincronizar el proyecto corregido con GitHub.
