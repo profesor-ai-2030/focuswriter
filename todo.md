@@ -1,8 +1,6 @@
-# Corrección GitHub/Vercel
+# Incidencia Vercel: aplicación no visible
 
-- [ ] Crear una copia estable antes de modificar el proyecto.
-- [ ] Eliminar la referencia de analíticas sin variables configuradas.
-- [ ] Incorporar logo y textura en recursos públicos del repositorio.
-- [ ] Cambiar las rutas Manus por rutas compatibles con Vercel.
-- [ ] Ejecutar build y comprobaciones de TypeScript.
-- [ ] Sincronizar el proyecto corregido con GitHub.
+- [ ] Revisar root, build output y entrada de producción en GitHub/Vercel.
+- [ ] Confirmar si el servidor de producción sirve el directorio correcto.
+- [ ] Corregir la configuración necesaria y verificar una copia limpia.
+- [ ] Sincronizar GitHub y documentar el paso final de Vercel.
